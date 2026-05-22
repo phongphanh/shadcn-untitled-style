@@ -1,0 +1,7 @@
+allowBuilds:
+  '@swc/core': true
+  esbuild: true
+  msw: true
+  sharp: true
+minimumReleaseAgeExclude:
+  - shadcn@4.8.0
